@@ -1,0 +1,119 @@
+/* ============================================
+   SCROLL ANIMATIONS - Webflow Style
+   ============================================
+   These styles match Webflow's scroll-triggered animations.
+   Elements start hidden and animate in when they enter the viewport.
+   This replicates the behavior of Webflow's data-w-id animations.
+*/
+
+/* Initial hidden state for animated elements */
+[data-scroll-animate] {
+  opacity: 0 !important;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Show elements that are already in viewport on initial load */
+[data-scroll-animate].animate-in {
+  opacity: 1 !important;
+}
+
+/* Fade in animation */
+[data-scroll-animate="fade"] {
+  opacity: 0 !important;
+  transition: opacity 0.8s ease;
+}
+
+[data-scroll-animate="fade"].animate-in {
+  opacity: 1 !important;
+}
+
+/* Fade up animation (most common) */
+[data-scroll-animate="fade-up"] {
+  opacity: 0 !important;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-scroll-animate="fade-up"].animate-in {
+  opacity: 1 !important;
+  transform: translateY(0);
+}
+
+/* Fade down animation */
+[data-scroll-animate="fade-down"] {
+  opacity: 0 !important;
+  transform: translateY(-30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-scroll-animate="fade-down"].animate-in {
+  opacity: 1 !important;
+  transform: translateY(0);
+}
+
+/* Fade left animation */
+[data-scroll-animate="fade-left"] {
+  opacity: 0 !important;
+  transform: translateX(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-scroll-animate="fade-left"].animate-in {
+  opacity: 1 !important;
+  transform: translateX(0);
+}
+
+/* Fade right animation */
+[data-scroll-animate="fade-right"] {
+  opacity: 0 !important;
+  transform: translateX(-30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-scroll-animate="fade-right"].animate-in {
+  opacity: 1 !important;
+  transform: translateX(0);
+}
+
+/* Scale animation */
+[data-scroll-animate="scale"] {
+  opacity: 0 !important;
+  transform: scale(0.9);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-scroll-animate="scale"].animate-in {
+  opacity: 1 !important;
+  transform: scale(1);
+}
+
+/* Stagger delay classes for sequential animations */
+[data-scroll-animate].delay-1 {
+  transition-delay: 0.1s;
+}
+
+[data-scroll-animate].delay-2 {
+  transition-delay: 0.2s;
+}
+
+[data-scroll-animate].delay-3 {
+  transition-delay: 0.3s;
+}
+
+[data-scroll-animate].delay-4 {
+  transition-delay: 0.4s;
+}
+
+[data-scroll-animate].delay-5 {
+  transition-delay: 0.5s;
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+

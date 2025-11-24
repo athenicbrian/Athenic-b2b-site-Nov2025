@@ -1,0 +1,25 @@
+{
+  "short_name": "Athenic",
+  "name": "Athenic Finance – B2B Crypto Retirement",
+  "description": "Integrate tax-advantaged crypto retirement accounts into your wallet or crypto platform. Turn your users into long-term customers with DeFi retirement products.",
+  "icons": [
+    {
+      "src": "/assets/logo192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary"
+}
+
